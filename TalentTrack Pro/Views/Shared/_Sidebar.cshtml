@@ -1,0 +1,52 @@
+﻿<div class="sidebar bg-primary text-white vh-100 p-3 fixed-top z-0" style="width:230px;">
+
+    @* <h5 class="mb-4">Menu</h5> *@
+
+    <div class="d-flex flex-column justify-content-between h-100">
+
+        <ul class="nav flex-column">
+
+            <li class="nav-item mb-2">
+                <a asp-controller="Dashboard" asp-action="Home" class="nav-link text-white">
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="nav-item mb-2">
+                <a asp-controller="Dashboard" asp-action="Employee" class="nav-link text-white">
+                    Employees
+                </a>
+            </li>
+
+            <li class="nav-item mb-2">
+                <a asp-controller="Dashboard" asp-action="Department" class="nav-link text-white">
+                    Departments
+                </a>
+            </li>
+
+        </ul>
+        <a asp-controller="Login" asp-action="Logout" class="text-white d-flex align-items-center gap-1 log-out">
+            <img src="~/images/logout.svg" alt="logout" width="30" height="30" />
+            Logout
+        </a>
+    </div>
+
+</div>
+
+<script>
+    // Get the current page path (e.g. "/Dashboard/Home")
+    var currentPath = window.location.pathname.toLowerCase();
+
+    // Get all sidebar nav links
+    var links = document.querySelectorAll(".sidebar .nav-item a");
+
+    // Loop through each link and check if its href matches the current URL
+    for (var i = 0; i < links.length; i++) {
+        var linkPath = links[i].getAttribute("href");
+
+        if (linkPath && currentPath === linkPath.toLowerCase()) {
+            // Add 'active' class to the parent <li>
+            links[i].parentElement.classList.add("active");
+        }
+    }
+</script>

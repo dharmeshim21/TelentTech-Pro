@@ -1,0 +1,44 @@
+﻿
+@{
+    ViewData["Title"] = "Home";
+}
+
+
+
+<section>
+    <div class="w-100 h-auto  p-5">
+        <h1>Welcome  @User.Identity.Name</h1>
+        <div class="box-container container gap-2">
+            <div class="row">
+                <div class="col-md-6 my-2">
+                    <div class="detail-box rounded-12 bg-primary p-5 d-flex flex-column align-items-center justify-content-center">
+                        <img src="/images/users.svg" width="50" height="50" alt="users"/>
+                        <h2 class="text-white fs-3 fw-medium">Total Users</h2>
+                        <span class="fs-3 text-white fw-medium">400</span>
+                    </div>
+                </div> 
+                <div class="col-md-6 my-2">
+                    <div class="detail-box rounded-12 bg-success p-5 d-flex flex-column align-items-center justify-content-center">
+                        <img src="/images/users.svg" width="50" height="50" alt="users" />
+                        <h2 class="text-white fs-3 fw-medium">Active Users</h2>
+                        <span class="fs-3 text-white fw-medium">200</span>
+                    </div>
+                </div>
+                <div class="col-md-6 my-2">
+                    <div class="detail-box rounded-12 bg-primary p-5 d-flex flex-column align-items-center justify-content-center">
+                        <img src="/images/department.svg" width="50" height="50" alt="users" />
+                        <h2 class="text-white fs-3 fw-medium">Total Department</h2>
+                        <span class="fs-3 text-white fw-medium">20</span>
+                    </div>
+                </div>
+                <div class="col-md-6 my-2">
+                    <div class="detail-box rounded-12 bg-success p-5 d-flex flex-column align-items-center justify-content-center">
+                        <img src="/images/department.svg" width="50" height="50" alt="users" />
+                        <h2 class="text-white fs-3 fw-medium">Active Department</h2>
+                        <span class="fs-3 text-white fw-medium">13</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

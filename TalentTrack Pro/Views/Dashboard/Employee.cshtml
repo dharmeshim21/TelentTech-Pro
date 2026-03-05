@@ -1,0 +1,172 @@
+﻿@{
+    ViewData["Title"] = "Employee";
+}
+
+<!-- DataTable CSS -->
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
+<link rel="stylesheet" href="~/css/datatable.css" />
+
+<h4 class="mb-3">Employees</h4>
+
+<!-- DataTable -->
+<div class="card shadow employee-table-card">
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table id="employeeTable" class="table mb-0" style="width:100%">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Department</th>
+                        <th>State</th>
+                        <th>City</th>
+                        <th>Skill</th>
+                        <th>Join Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Amit</td>
+                        <td>Sharma</td>
+                        <td>amit.sharma@email.com</td>
+                        <td>9876543210</td>
+                        <td>Engineering</td>
+                        <td>Maharashtra</td>
+                        <td>Mumbai</td>
+                        <td>C#</td>
+                        <td>2024-01-15</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Priya</td>
+                        <td>Patel</td>
+                        <td>priya.patel@email.com</td>
+                        <td>9876543211</td>
+                        <td>HR</td>
+                        <td>Gujarat</td>
+                        <td>Ahmedabad</td>
+                        <td>Recruitment</td>
+                        <td>2023-06-20</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Rahul</td>
+                        <td>Verma</td>
+                        <td>rahul.verma@email.com</td>
+                        <td>9876543212</td>
+                        <td>Engineering</td>
+                        <td>Karnataka</td>
+                        <td>Bangalore</td>
+                        <td>JavaScript</td>
+                        <td>2024-03-10</td>
+                        <td><span class="badge bg-danger">Inactive</span></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Sneha</td>
+                        <td>Kulkarni</td>
+                        <td>sneha.kulkarni@email.com</td>
+                        <td>9876543213</td>
+                        <td>Design</td>
+                        <td>Maharashtra</td>
+                        <td>Pune</td>
+                        <td>Figma</td>
+                        <td>2023-11-05</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Vikram</td>
+                        <td>Singh</td>
+                        <td>vikram.singh@email.com</td>
+                        <td>9876543214</td>
+                        <td>Marketing</td>
+                        <td>Delhi</td>
+                        <td>New Delhi</td>
+                        <td>SEO</td>
+                        <td>2024-02-28</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Neha</td>
+                        <td>Joshi</td>
+                        <td>neha.joshi@email.com</td>
+                        <td>9876543215</td>
+                        <td>Engineering</td>
+                        <td>Tamil Nadu</td>
+                        <td>Chennai</td>
+                        <td>Python</td>
+                        <td>2023-09-12</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Rohan</td>
+                        <td>Mehta</td>
+                        <td>rohan.mehta@email.com</td>
+                        <td>9876543216</td>
+                        <td>Finance</td>
+                        <td>Gujarat</td>
+                        <td>Surat</td>
+                        <td>Excel</td>
+                        <td>2024-04-01</td>
+                        <td><span class="badge bg-danger">Inactive</span></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Anjali</td>
+                        <td>Desai</td>
+                        <td>anjali.desai@email.com</td>
+                        <td>9876543217</td>
+                        <td>HR</td>
+                        <td>Rajasthan</td>
+                        <td>Jaipur</td>
+                        <td>Payroll</td>
+                        <td>2023-07-18</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Karan</td>
+                        <td>Gupta</td>
+                        <td>karan.gupta@email.com</td>
+                        <td>9876543218</td>
+                        <td>Engineering</td>
+                        <td>Uttar Pradesh</td>
+                        <td>Noida</td>
+                        <td>SQL</td>
+                        <td>2024-05-22</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Divya</td>
+                        <td>Rao</td>
+                        <td>divya.rao@email.com</td>
+                        <td>9876543219</td>
+                        <td>Design</td>
+                        <td>Telangana</td>
+                        <td>Hyderabad</td>
+                        <td>Photoshop</td>
+                        <td>2023-12-30</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- jQuery + DataTables JS -->
+<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+<script src="~/js/datatable.js"></script>
