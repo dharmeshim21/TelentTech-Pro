@@ -1,5 +1,6 @@
 html {
   font-size: 14px;
+  scroll-behavior:smooth;
 }
 
 @media (min-width: 768px) {
@@ -94,3 +95,12 @@ body {
 .bg-primary-light {
   background-color: #e7f1ff;
 }
+
+section {
+    padding: 50px 0px;
+}
+.layout-container {
+    width: 100%;
+    max-width: 1200px;
+}
+

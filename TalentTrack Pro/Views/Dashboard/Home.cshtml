@@ -1,12 +1,9 @@
-﻿
+﻿@model TalentTrack_Pro.Models.EmployeeDashboardStats
 @{
-    ViewData["Title"] = "Home";
+    ViewData["Title"] = "Admin Dashboard";
 }
-
-
-
 <section>
-    <div class="w-100 h-auto  p-5">
+    <div class=layout-container">
         <h1>Welcome  @User.Identity.Name</h1>
         <div class="box-container container gap-2">
             <div class="row">
@@ -14,28 +11,28 @@
                     <div class="detail-box rounded-12 bg-primary p-5 d-flex flex-column align-items-center justify-content-center">
                         <img src="/images/users.svg" width="50" height="50" alt="users"/>
                         <h2 class="text-white fs-3 fw-medium">Total Users</h2>
-                        <span class="fs-3 text-white fw-medium">400</span>
+                        <span class="fs-3 text-white fw-medium">@Model.TotalEmployees</span>
                     </div>
                 </div> 
                 <div class="col-md-6 my-2">
                     <div class="detail-box rounded-12 bg-success p-5 d-flex flex-column align-items-center justify-content-center">
                         <img src="/images/users.svg" width="50" height="50" alt="users" />
                         <h2 class="text-white fs-3 fw-medium">Active Users</h2>
-                        <span class="fs-3 text-white fw-medium">200</span>
+                        <span class="fs-3 text-white fw-medium">@Model.ActiveEmployees</span>
                     </div>
                 </div>
                 <div class="col-md-6 my-2">
                     <div class="detail-box rounded-12 bg-primary p-5 d-flex flex-column align-items-center justify-content-center">
                         <img src="/images/department.svg" width="50" height="50" alt="users" />
                         <h2 class="text-white fs-3 fw-medium">Total Department</h2>
-                        <span class="fs-3 text-white fw-medium">20</span>
+                        <span class="fs-3 text-white fw-medium">@Model.TotalDepartments</span>
                     </div>
                 </div>
                 <div class="col-md-6 my-2">
                     <div class="detail-box rounded-12 bg-success p-5 d-flex flex-column align-items-center justify-content-center">
                         <img src="/images/department.svg" width="50" height="50" alt="users" />
                         <h2 class="text-white fs-3 fw-medium">Active Department</h2>
-                        <span class="fs-3 text-white fw-medium">13</span>
+                        <span class="fs-3 text-white fw-medium">@Model.ActiveDepartments</span>
                     </div>
                 </div>
             </div>
